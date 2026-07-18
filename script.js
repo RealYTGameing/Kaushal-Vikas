@@ -1,4 +1,4 @@
-/* =========================================================
+git add ./* =========================================================
    KAUSHAL VIKAS — script.js
    This file has ONE job the whole site depends on: a list of
    which image files belong to which category. Everything else
@@ -49,8 +49,8 @@ const GALLERY = {
   // newcategory: {
   //   title: "My New Activity",
   //   images: [
-  //     "images/new-category/photo-1.jpg",
-  //     "images/new-category/photo-2.jpg",
+  //     "images/new-category/photo-1.jpeg",
+  //     "images/new-category/photo-2.jpeg",
   //   ],
   // },
 };
