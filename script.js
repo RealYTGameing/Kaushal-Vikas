@@ -1,9 +1,9 @@
-git add ./* =========================================================
-   KAUSHAL VIKAS — script.js
+/* =========================================================
+   KAUSHAL VIKAS -- script.js
    This file has ONE job the whole site depends on: a list of
    which image files belong to which category. Everything else
    (opening the gallery, the lightbox, the counters) just reads
-   from this list — you never have to touch the HTML to add photos.
+   from this list -- you never have to touch the HTML to add photos.
    ========================================================= */
 
 // -----------------------------------------------------------
@@ -15,7 +15,7 @@ git add ./* =========================================================
 // -----------------------------------------------------------
 const GALLERY = {
   medical1: {
-    title: "Medical Checkup — Batch 1",
+    title: "Medical Checkup -- Batch 1",
     images: [
       "images/medical-batch1/batch1-1.jpeg",
       "images/medical-batch1/batch1-2.jpeg",
@@ -24,7 +24,7 @@ const GALLERY = {
     ],
   },
   medical2: {
-    title: "Medical Checkup — Batch 2",
+    title: "Medical Checkup -- Batch 2",
     images: [
       "images/medical-batch2/batch2-1.jpeg",
       "images/medical-batch2/batch2-2.jpeg",
@@ -92,7 +92,7 @@ document.querySelectorAll("[data-open]").forEach((button) => {
 });
 
 // -----------------------------------------------------------
-// 4. CLOSE THE GALLERY (backdrop click or the ✕ button)
+// 4. CLOSE THE GALLERY (backdrop click or the close button)
 // -----------------------------------------------------------
 document.querySelectorAll("[data-close]").forEach((el) => {
   el.addEventListener("click", () => {
@@ -102,7 +102,7 @@ document.querySelectorAll("[data-close]").forEach((el) => {
 });
 
 // -----------------------------------------------------------
-// 5. LIGHTBOX — click a thumbnail to see the full-size photo
+// 5. LIGHTBOX -- click a thumbnail to see the full-size photo
 // -----------------------------------------------------------
 function openLightbox(src) {
   lightboxImg.src = src;
@@ -129,7 +129,7 @@ document.addEventListener("keydown", (e) => {
 });
 
 // -----------------------------------------------------------
-// 6. HERO COUNTERS — animate the numbers counting up on load
+// 6. HERO COUNTERS -- animate the numbers counting up on load
 // -----------------------------------------------------------
 document.querySelectorAll(".stat-number").forEach((el) => {
   const target = parseInt(el.getAttribute("data-count"), 10);
