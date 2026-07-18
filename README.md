@@ -1,1 +1,1 @@
-# Kaushal-Vikas
+# Kaushal-Vikas, this is a detailed website with everything needed to add stufff as well.
